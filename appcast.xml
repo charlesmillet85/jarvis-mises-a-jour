@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Jarvis</title>
-    <link>https://charlesmillet85.github.io/jarvis-mises-a-jour/appcast.xml</link>
+    <link>https://www.charlesmillet.com/jarvis-mises-a-jour/appcast.xml</link>
     <description>Mises à jour de Jarvis</description>
   </channel>
 </rss>
